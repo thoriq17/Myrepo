@@ -1,11 +1,44 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-  <meta charset="utf-8">
-  <title>Website Pertama dari HP</title>
+  <meta charset="UTF-8">
+  <title>Profil Pribadi</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Halo Dunia 🎉</h1>
-  <p>Website ini dibuat langsung dari HP pakai Termux + GitHub!</p>
+  <header>
+    <h1>Nama Kamu</h1>
+    <p>Profil Pribadi & Portfolio</p>
+  </header>
+
+  <section id="about">
+    <h2>Tentang Saya</h2>
+    <p>Halo! Saya [Nama Kamu], seorang web developer pemula yang sedang belajar membuat website menggunakan Termux dan GitHub.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Keahlian</h2>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Kontak</h2>
+    <p>Email: contoh@email.com</p>
+    <button onclick="sayHello()">Klik Saya!</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Nama Kamu. Semua hak cipta dilindungi.</p>
+  </footer>
+
+  <script>
+    function sayHello() {
+      alert("Halo! Terima kasih sudah mengunjungi profil saya 😎");
+    }
+  </script>
 </body>
 </html>
